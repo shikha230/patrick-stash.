@@ -1,0 +1,1 @@
+No Content: https://stashpatrick.cc/assets/plugins/ratings-2/jquery.star-rating.js

@@ -1,0 +1,1 @@
+No Content: https://stashpatrick.cc/assets/plugins/rating/rating-picker.js
